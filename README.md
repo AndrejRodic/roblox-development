@@ -8,7 +8,7 @@ The team built reusable game templates to help creators launch Roblox experience
 
 ## My contribution
 
-I co-developed systems in Luau with the team, including player-data persistence, NPC placement and collection, reusable user interfaces, and mobile controls. I also helped plan features, debug issues, test behavior, and coordinate the coding team.
+I developed systems in Luau with the team, including player-data persistence, NPC placement and collection, reusable user interfaces, and mobile controls. I also helped plan features, debug issues, test behavior, and coordinate the coding team.
 
 The work was collaborative. The exact division of code ownership and which individual systems shipped should be confirmed before adding code samples.
 
